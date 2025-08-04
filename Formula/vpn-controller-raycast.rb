@@ -1,7 +1,7 @@
 class VpnControllerRaycast < Formula
   desc "Raycast extension for controlling VPN Exit Controller"
-  homepage "https://gitea.rbnk.uk/admin/vpn-controller-raycast"
-  url "https://gitea.rbnk.uk/admin/vpn-controller-raycast/archive/v1.0.0.tar.gz"
+  homepage "https://github.com/rickoslyder/vpn-controller-raycast"
+  url "https://github.com/rickoslyder/vpn-controller-raycast/archive/refs/tags/v1.0.0.tar.gz"
   sha256 "placeholder_sha256_will_be_updated_on_release"
   version "1.0.0"
   license "MIT"

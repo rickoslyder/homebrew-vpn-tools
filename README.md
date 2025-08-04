@@ -5,7 +5,11 @@ Custom Homebrew tap for VPN-related tools and utilities.
 ## Installation
 
 ```bash
-brew tap rbnk/vpn-tools https://gitea.rbnk.uk/admin/homebrew-vpn-tools.git
+# Using GitHub mirror (recommended)
+brew tap rickoslyder/vpn-tools https://github.com/rickoslyder/homebrew-vpn-tools
+
+# Or using Gitea (if accessible)
+brew tap admin/vpn-tools https://gitea.rbnk.uk/admin/homebrew-vpn-tools.git
 ```
 
 ## Available Formulae
